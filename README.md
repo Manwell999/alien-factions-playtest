@@ -28,7 +28,7 @@ The launcher needs nothing else installed. If the game needs the Microsoft Visua
 ## Playing with friends
 
 **Hosting.** Click HOST MATCH. The first time, Windows Firewall asks whether AlienFactions may use the network:
-tick **Private networks** and click **Allow**. The launcher asks your router to open UDP port 7777 (UPnP) and shows
+click **Allow** (tick Private networks, and Public too if your PC's network is set to Public). The launcher asks your router to open UDP port 7777 (UPnP) and shows
 the address to send to your friends, with a **COPY** button. The port is closed again when the match ends.
 
 If the launcher says the port could not be opened:
