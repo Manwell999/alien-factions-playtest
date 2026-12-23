@@ -20,7 +20,7 @@ The launcher needs nothing else installed. If the game needs the Microsoft Visua
 ## Buttons
 
 - **PLAY**: the main menu. Set your name there, then PLAY to host a game or join one.
-- **SOLO PRACTICE**: offline practice on the map you pick at the top right; a target dummy appears in front of you after 5 seconds.
+- **SOLO PRACTICE**: a match on your own on the map you pick at the top right, with standing targets beside every zone.
 - **HOST MATCH**: starts a match right away that friends can join.
 - **JOIN**: type the host's address and click JOIN.
 - **Check for updates**: looks for a newer build (it also checks every time the launcher starts).
@@ -42,7 +42,7 @@ can use the host's local address (it looks like `192.168.x.x`) or the main menu'
 
 ## Maps
 
-- **Chaat Orbit**: a night beach with a street food market, parked on an asteroid. The vendors throw the food into the arena.
+- **Chaat Orbit**: a dusk beach with a street food market, parked on an asteroid. The vendors are cranky and throw things at you.
 - **Saucer Springs**: a quiet suburb under a glass dome. The homeowners' association owns the sky.
 
 ## Controls (keyboard + mouse)
