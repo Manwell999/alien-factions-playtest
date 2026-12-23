@@ -20,7 +20,7 @@ The launcher needs nothing else installed. If the game needs the Microsoft Visua
 ## Buttons
 
 - **PLAY**: the main menu. Set your name there, then PLAY to host a game or join one.
-- **SOLO PRACTICE**: a match on your own on the map you pick at the top right, with standing targets beside every zone.
+- **SOLO PRACTICE**: a match against bots on the map you pick at the top right. Difficulty and standing targets: PLAY, Practice tab. It pays no Clout.
 - **HOST MATCH**: starts a match right away that friends can join.
 - **JOIN**: type the host's address and click JOIN.
 - **Check for updates**: looks for a newer build (it also checks every time the launcher starts).
