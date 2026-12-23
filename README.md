@@ -19,8 +19,8 @@ The launcher needs nothing else installed. If the game needs the Microsoft Visua
 
 ## Buttons
 
-- **PLAY**: the main menu. Set your name there, then PLAY (host) or JOIN.
-- **SOLO PRACTICE**: offline practice; a target dummy appears in front of you after 5 seconds.
+- **PLAY**: the main menu. Set your name there, then PLAY to host a game or join one.
+- **SOLO PRACTICE**: offline practice on the map you pick at the top right; a target dummy appears in front of you after 5 seconds.
 - **HOST MATCH**: starts a match right away that friends can join.
 - **JOIN**: type the host's address and click JOIN.
 - **Check for updates**: looks for a newer build (it also checks every time the launcher starts).
@@ -38,7 +38,12 @@ If the launcher says the port could not be opened:
   forwarding needed).
 
 **Joining.** Type the address the host sent you into the JOIN box and click JOIN. Friends on the same home network
-can use the host's local address (it looks like `192.168.x.x`) or the main menu's JOIN > FIND LAN GAMES.
+can use the host's local address (it looks like `192.168.x.x`) or the main menu's PLAY > JOIN A GAME.
+
+## Maps
+
+- **Chaat Orbit**: a night beach with a street food market, parked on an asteroid. The vendors throw the food into the arena.
+- **Saucer Springs**: a quiet suburb under a glass dome. The homeowners' association owns the sky.
 
 ## Controls (keyboard + mouse)
 
@@ -60,7 +65,7 @@ can use the host's local address (it looks like `192.168.x.x`) or the main menu'
 | Tab (hold) | Scoreboard |
 | Esc | Pause menu (settings, leave, quit) |
 
-Gamepads work too. Hold the A / B / C zones to score; you earn XP and unlock new alien classes as you level up.
+Gamepads work too. Hold the zones to score; you earn XP and unlock new alien classes as you level up.
 The full list is in `HOW_TO_PLAY.txt` (the launcher's "How to play" link).
 
 These are development test builds: expect bugs.
